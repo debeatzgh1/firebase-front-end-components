@@ -30,7 +30,7 @@
     pointer-events: none;
   }
 
-  .dbz-left {
+  .ads-left {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -52,13 +52,13 @@
     letter-spacing: -0.5px;
   }
 
-  .dbz-meta {
+  .ads-meta {
     display: flex;
     flex-direction: column;
     min-width: 0;
   }
 
-  .dbz-title-row {
+  .ads-title-row {
     display: flex;
     align-items: center;
     gap: 6px;
@@ -169,13 +169,13 @@
     </div>
   </div>
 
-  <div class="dbz-actions">
+  <div class="Ads-actions">
     <!-- Replace href with your exact debeatzgh.io GitHub/Cloudflare Pages URL -->
-    <a class="dbz-oembed-btn" href="https://debeatzgh1.github.io/--/" target="_blank" rel="noopener noreferrer" data-oembed="https://debeatzgh1.github.io/--/">
+    <a class="ads-oembed-btn" href="https://debeatzgh1.github.io/--/" target="_blank" rel="noopener noreferrer" data-oembed="https://debeatzgh1.github.io/--/">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3zM5 5h6v2H5v12h12v-6h2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg>
       <span>Open Hub</span>
     </a>
-    <button class="dbz-close" type="button" aria-label="Dismiss banner" onclick="document.getElementById('dbz-float-dock').classList.add('dbz-hidden')">&times;</button>
+    <button class="dbz-close" type="button" aria-label="Dismiss banner" onclick="document.getElementById('dbz-float-dock').classList.add('ads-hidden')">&times;</button>
   </div>
 </div>
 
